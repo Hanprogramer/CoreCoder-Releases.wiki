@@ -16,6 +16,13 @@ Welcome! This is the plugins system documentation for Core Coder (since v1.1.0).
 * [corecoder:isfolder](https://github.com/Hanprogramer/CoreCoder-Releases/wiki/Plugins-Docs#corecoderisfolder)
 * [corecoder:gettexturename](https://github.com/Hanprogramer/CoreCoder-Releases/wiki/Plugins-Docs#corecodergettexturename)
 * [corecoder:getvar](https://github.com/Hanprogramer/CoreCoder-Releases/wiki/Plugins-Docs#corecodergetvar)
+### Builtin variables
+* [corecoder:rpfolder](https://github.com/Hanprogramer/CoreCoder-Releases/wiki/Plugins-Docs#corecoderrpfolder)
+* [corecoder:bpfolder](https://github.com/Hanprogramer/CoreCoder-Releases/wiki/Plugins-Docs#corecoderbpfolder)
+* [corecoder:corefolder](https://github.com/Hanprogramer/CoreCoder-Releases/wiki/Plugins-Docs#corecodercorefolder)
+* [corecoder:pluginsfolder](https://github.com/Hanprogramer/CoreCoder-Releases/wiki/Plugins-Docs#corecoderpluginsfolder)
+* [corecoder:version](https://github.com/Hanprogramer/CoreCoder-Releases/wiki/Plugins-Docs#corecoderversion)
+* [corecoder:isonline](https://github.com/Hanprogramer/CoreCoder-Releases/wiki/Plugins-Docs#corecoderisonline)
 
 # Docs
 ## corecoder:plugins
@@ -79,5 +86,7 @@ Runs when the window regains it's focus
 Can be get from `corecoder:getvar <name>`.
 ### corecoder:rpfolder
 ### corecoder:bpfolder
-### 
-### 
+### corecoder:corefolder
+### corecoder:pluginsfolder
+### corecoder:version
+### corecoder:isonline
