@@ -1,0 +1,1 @@
+Welcome! This is the plugins system documentation for Core Coder (since v1.1.0). You can find tutorials, tips, howtos, and other cool things.
