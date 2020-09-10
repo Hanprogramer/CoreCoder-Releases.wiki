@@ -1,17 +1,18 @@
+* [corecoder:plugins](https://github.com/Hanprogramer/CoreCoder-Releases/wiki/Plugins-Docs#corecoderplugins)
 Events / hooks
-* corecoder:buttons
-* corecoder:close
-* corecoder:refresh
+* [corecoder:buttons](https://github.com/Hanprogramer/CoreCoder-Releases/wiki/Plugins-Docs#corecoderbuttons)
+* [corecoder:close](https://github.com/Hanprogramer/CoreCoder-Releases/wiki/Plugins-Docs#corecoderclose)
+* [corecoder:refresh](https://github.com/Hanprogramer/CoreCoder-Releases/wiki/Plugins-Docs#corecoderrefresh)
 Methods 
-* corecoder:print
-* corecoder:setvar
-* corecoder:cmd
-* corecoder:copyfile
-* corecoder:delfile
-* corecoder:delfolder
-* corecoder:isfolder
-* corecoder:gettexturename
-* corecoder:getvar
+* [corecoder:print](https://github.com/Hanprogramer/CoreCoder-Releases/wiki/Plugins-Docs#corecoderprint)
+* [corecoder:setvar](https://github.com/Hanprogramer/CoreCoder-Releases/wiki/Plugins-Docs#corecodersetvar)
+* [corecoder:cmd](https://github.com/Hanprogramer/CoreCoder-Releases/wiki/Plugins-Docs#corecodercmd)
+* [corecoder:copyfile](https://github.com/Hanprogramer/CoreCoder-Releases/wiki/Plugins-Docs#corecodercopyfile)
+* [corecoder:delfile](https://github.com/Hanprogramer/CoreCoder-Releases/wiki/Plugins-Docs#corecoderdelfile)
+* [corecoder:delfolder](https://github.com/Hanprogramer/CoreCoder-Releases/wiki/Plugins-Docs#corecoderdelfolder)
+* [corecoder:isfolder](https://github.com/Hanprogramer/CoreCoder-Releases/wiki/Plugins-Docs#corecoderisfolder)
+* [corecoder:gettexturename](https://github.com/Hanprogramer/CoreCoder-Releases/wiki/Plugins-Docs#corecodergettexturename)
+* [corecoder:getvar](https://github.com/Hanprogramer/CoreCoder-Releases/wiki/Plugins-Docs#corecodergetvar)
 
 # Welcome!
 Welcome! This is the plugins system documentation for Core Coder (since v1.1.0). You can find tutorials, tips, howtos, and other cool things.
