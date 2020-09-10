@@ -2,7 +2,6 @@ Events / hooks
 * corecoder:buttons
 * corecoder:close
 * corecoder:refresh
-[asd](www.google.com)
 Methods 
 * corecoder:print
 * corecoder:setvar
