@@ -1,6 +1,6 @@
 # Welcome!
 Welcome! This is the plugins system documentation for Core Coder (since v1.1.0). You can find tutorials, tips, howtos, and other cool things.
-
+[Check out example plugin here](https://github.com/Hanprogramer/CoreCoder-Releases/wiki/Basic-Plugins-Example)
 * [corecoder:plugins](https://github.com/Hanprogramer/CoreCoder-Releases/wiki/Plugins-Docs#corecoderplugins)
 ### Events / hooks
 * [corecoder:buttons](https://github.com/Hanprogramer/CoreCoder-Releases/wiki/Plugins-Docs#corecoderbuttons)
