@@ -1,5 +1,5 @@
 # Basic Plugins Example
-`JSON{
+```{
 	"author" : "Hanprogramer",
 	"version" : "1.0.0",
 	"description" : "Automatically regenerates your 'items-texture.json'",
@@ -16,4 +16,4 @@
 		"corecoder:refresh" : [
 		]
 	}
-}`
+}```
