@@ -1,3 +1,20 @@
+# Events / hooks
+## 
+## corecoder:buttons
+## corecoder:close
+## corecoder:refresh
+[asd](www.google.com)
+# Methods 
+## corecoder:print
+## corecoder:setvar
+## corecoder:cmd
+## corecoder:copyfile
+## corecoder:delfile
+## corecoder:delfolder
+## corecoder:isfolder
+## corecoder:gettexturename
+## corecoder:getvar
+
 # Welcome!
 Welcome! This is the plugins system documentation for Core Coder (since v1.1.0). You can find tutorials, tips, howtos, and other cool things.
 # Docs
