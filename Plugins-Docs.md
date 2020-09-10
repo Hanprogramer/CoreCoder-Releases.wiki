@@ -1,9 +1,9 @@
 * [corecoder:plugins](https://github.com/Hanprogramer/CoreCoder-Releases/wiki/Plugins-Docs#corecoderplugins)
-Events / hooks
+### Events / hooks
 * [corecoder:buttons](https://github.com/Hanprogramer/CoreCoder-Releases/wiki/Plugins-Docs#corecoderbuttons)
 * [corecoder:close](https://github.com/Hanprogramer/CoreCoder-Releases/wiki/Plugins-Docs#corecoderclose)
 * [corecoder:refresh](https://github.com/Hanprogramer/CoreCoder-Releases/wiki/Plugins-Docs#corecoderrefresh)
-Methods 
+### Methods 
 * [corecoder:print](https://github.com/Hanprogramer/CoreCoder-Releases/wiki/Plugins-Docs#corecoderprint)
 * [corecoder:setvar](https://github.com/Hanprogramer/CoreCoder-Releases/wiki/Plugins-Docs#corecodersetvar)
 * [corecoder:cmd](https://github.com/Hanprogramer/CoreCoder-Releases/wiki/Plugins-Docs#corecodercmd)
