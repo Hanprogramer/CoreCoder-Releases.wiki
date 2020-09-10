@@ -1,0 +1,28 @@
+Welcome! This is the plugins system documentation for Core Coder (since v1.1.0). You can find tutorials, tips, howtos, and other cool things.
+# Docs
+## corecoder:plugins
+This is the main part of your plugins. Core Coder will read from this file and applies it to the app.
+```
+"corecoder:plugins" : {
+	"corecoder:init" : [
+		"corecoder:setvar message Hello World!",
+		"corecoder:print message"
+	],
+	"corecoder:buttons" : [
+	],
+	"corecoder:close":[
+	],
+	"corecoder:refresh" : [
+	]
+}
+```
+
+# Events / hooks
+## corecoder:init
+Runs when your plugin is loaded
+## corecoder:buttons
+Runs when corecoder is creating the toolbar
+## corecoder:close
+Runs when corecoder is about to close
+## corecoder:refresh
+Runs when the window regains it's focus
