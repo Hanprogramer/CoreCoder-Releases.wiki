@@ -50,19 +50,34 @@ Runs when the window regains it's focus
 # Methods 
 ## corecoder:print
 `corecoder:print <message...>`
+
 ## corecoder:setvar
 `corecoder:setvar <varname> <value>`
+
 ## corecoder:cmd
 `corecoder:cmd <command>`
+
 ## corecoder:copyfile
 `corecoder:copyfile <srcfile> <dstfile>`
+
 ## corecoder:delfile
 `corecoder:delfile <path>`
+
 ## corecoder:delfolder
 `corecoder:delfolder <path>`
+
 ## corecoder:isfolder
 `corecoder:isfolder #returns: bool`
+
 ## corecoder:gettexturename
 `corecoder:gettexturename <name> #returns: string`
+
 ## corecoder:getvar
 `corecoder:getvar <varname> #returns: any`
+
+# Builtin variables
+Can be get from `corecoder:getvar <name>`.
+### corecoder:rpfolder
+### corecoder:bpfolder
+### 
+### 
