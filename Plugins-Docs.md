@@ -16,6 +16,7 @@ Welcome! This is the plugins system documentation for Core Coder (since v1.1.0).
 * [corecoder:isfolder](https://github.com/Hanprogramer/CoreCoder-Releases/wiki/Plugins-Docs#corecoderisfolder)
 * [corecoder:gettexturename](https://github.com/Hanprogramer/CoreCoder-Releases/wiki/Plugins-Docs#corecodergettexturename)
 * [corecoder:getvar](https://github.com/Hanprogramer/CoreCoder-Releases/wiki/Plugins-Docs#corecodergetvar)
+* [corecoder:execute](https://github.com/Hanprogramer/CoreCoder-Releases/wiki/Plugins-Docs#corecoderexecute)
 ### Builtin variables
 * [corecoder:rpfolder](https://github.com/Hanprogramer/CoreCoder-Releases/wiki/Plugins-Docs#corecoderrpfolder)
 * [corecoder:bpfolder](https://github.com/Hanprogramer/CoreCoder-Releases/wiki/Plugins-Docs#corecoderbpfolder)
@@ -81,6 +82,9 @@ Runs when the window regains it's focus
 
 ## corecoder:getvar
 `corecoder:getvar <varname> #returns: any`
+
+## corecoder:execute
+`corecoder:execute <function name>`
 
 # Builtin variables
 Can be get from `corecoder:getvar <name>`.
