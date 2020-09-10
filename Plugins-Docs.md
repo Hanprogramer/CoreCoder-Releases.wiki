@@ -1,3 +1,6 @@
+# Welcome!
+Welcome! This is the plugins system documentation for Core Coder (since v1.1.0). You can find tutorials, tips, howtos, and other cool things.
+
 * [corecoder:plugins](https://github.com/Hanprogramer/CoreCoder-Releases/wiki/Plugins-Docs#corecoderplugins)
 ### Events / hooks
 * [corecoder:buttons](https://github.com/Hanprogramer/CoreCoder-Releases/wiki/Plugins-Docs#corecoderbuttons)
@@ -14,8 +17,6 @@
 * [corecoder:gettexturename](https://github.com/Hanprogramer/CoreCoder-Releases/wiki/Plugins-Docs#corecodergettexturename)
 * [corecoder:getvar](https://github.com/Hanprogramer/CoreCoder-Releases/wiki/Plugins-Docs#corecodergetvar)
 
-# Welcome!
-Welcome! This is the plugins system documentation for Core Coder (since v1.1.0). You can find tutorials, tips, howtos, and other cool things.
 # Docs
 ## corecoder:plugins
 This is the main part of your plugins. Core Coder will read from this file and applies it to the app. type: Object
